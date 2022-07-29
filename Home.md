@@ -1,1 +1,1 @@
-Welcome to the before wiki!
+- [事前準備](https://github.com/protoout/before/wiki/%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
