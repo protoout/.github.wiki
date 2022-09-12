@@ -1,2 +1,2 @@
-- [一般クラス: 事前準備](https://github.com/protoout/before/wiki/%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
+- [一般クラス: 事前準備](https://github.com/protoout/before/wiki/%E4%B8%80%E8%88%AC%E3%82%AF%E3%83%A9%E3%82%B9-%E4%BA%8B%E5%89%8D%E6%BA%96%E5%82%99)
 - [イオングループクラス: 事前準備](https://github.com/protoout/before/wiki/%E3%82%A4%E3%82%AA%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E6%96%B9)
